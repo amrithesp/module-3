@@ -1,0 +1,4 @@
+@"
+pandas
+numpy
+"@ | Set-Content requirements.txt -Encoding UTF8
